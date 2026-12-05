@@ -21,15 +21,37 @@
   <meta property="og:image" content="https://hypothermia15.github.io/kaygi-kurdu/sharing/thumb.png">
   <meta property="og:description" content="Bir ruh sağlığı yolculuğu, biraz bilim ve uygulanabilir önerilerle. Nicky Case denemesinin Türkçe uyarlaması.">
   <meta property="og:site_name" content="Kaygı Kurdu ile Ruh Sağlığı İpuçları">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="theme-color" content="#202020">
 
   <!-- Styles -->
   <link rel="stylesheet" type="text/css" href="index.css">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta charset="utf-8">
 
 </head>
 
 <body>
+
+<div id="okuma-ilerleme" aria-hidden="true"><div id="okuma-ilerleme-ic"></div></div>
+
+<nav class="okuma-bar" aria-label="Okuma araçları">
+  <div class="okuma-bar-ic">
+    <div class="okuma-sol">
+      <a class="bar-link" href="https://miracbarisusta.com/rehberler/">← Rehberler</a>
+      <a class="bar-atla" href="#toc_4">9 Alışkanlık ↓</a>
+      <a class="bar-atla bar-atla-plan" href="#aliskanlik-kart">Planlayıcı ↓</a>
+    </div>
+    <div class="okuma-sag">
+      <div class="tema-grup" role="group" aria-label="Okuma teması">
+        <button type="button" class="tema-btn aktif" data-tema-btn="acik" aria-pressed="true" title="Açık tema">☀ Açık</button>
+        <button type="button" class="tema-btn" data-tema-btn="sepya" aria-pressed="false" title="Sepya tema">◐ Sepya</button>
+        <button type="button" class="tema-btn" data-tema-btn="koyu" aria-pressed="false" title="Koyu tema">☾ Koyu</button>
+      </div>
+      <button type="button" id="yazi-olcek-btn" class="yazi-btn" title="Yazı boyutunu değiştir">Aa 100%</button>
+    </div>
+  </div>
+</nav>
 
 <div id="top"><div></div></div>
 
@@ -289,6 +311,32 @@ Daha iyi bir insan olmak.</p>
 <li>Beden sağlığı ruh sağlığını, ruh sağlığı beden sağlığını etkiler. Donanım yazılımı, yazılım donanımı etkiler.</li>
 <li><strong>Yazılımın ve donanımın için 9 Ruh Sağlığı Alışkanlığı:</strong> meditasyon, günlük tutmak, uyku, egzersiz, beslenme, arkadaşlarla konuşmak, yeni arkadaşlar edinmek, öğrenmek, erdemleri çalışmak.</li>
 </ul>
+
+<section id="aliskanlik-kart" class="ek-arac" aria-labelledby="aliskanlik-kart-baslik">
+  <div class="ek-arac-ust">
+    <div>
+      <span class="ek-etiket">ETKİLEŞİMLİ TAKİP KARTI</span>
+      <h2 id="aliskanlik-kart-baslik">9 Alışkanlık &amp; "Olunca → Yaparım" Planlayıcısı</h2>
+    </div>
+    <span id="aliskanlik-sayac" class="ek-sayac">0 / 9 seçildi</span>
+  </div>
+  <p class="ek-aciklama">Aynı anda yalnızca <strong>tek bir alışkanlıkla</strong> başla. Aşağıdan üzerinde çalışmak istediğin alışkanlığı seç, kendi "Olunca → yaparım" cümleni yaz ve 7 günlük ⭕ / ❌ izini işaretle (yalnızca bu cihazda saklanır).</p>
+  <div class="aliskanlik-cubuk" aria-hidden="true"><div id="aliskanlik-cubuk-ic"></div></div>
+  <div id="aliskanlik-izgara" class="aliskanlik-izgara" role="group" aria-label="9 ruh sağlığı alışkanlığı"></div>
+
+  <div class="plan-kutu">
+    <label for="plan-not-girdi" class="plan-etiket">Seçili alışkanlık (<strong id="aktif-aliskanlik-ad">Meditasyon</strong>) için "Olunca → yaparım" planım:</label>
+    <input id="plan-not-girdi" class="plan-girdi" type="text" maxlength="220" autocomplete="off">
+    <div class="hafta-satir">
+      <span class="hafta-etiket">7 günlük ⭕ / ❌ takip (dokunarak değiştir):</span>
+      <div id="haftalik-iz" class="haftalik-iz"></div>
+    </div>
+    <div class="plan-aksiyon">
+      <button type="button" id="plan-yazdir-btn" class="plan-btn plan-btn-ana">Yazdır / PDF</button>
+      <button type="button" id="plan-sifirla-btn" class="plan-btn">Sıfırla</button>
+    </div>
+  </div>
+</section>
 <hr />
 <h1 id="toc_19">Ben ve Kurdum</h1>
 <p>Bu bir film olsaydı kurdumla dost olmayı, arka planda patlamalar olan sarsıcı bir arınma anında öğrenmem gerekirdi. İyi bir hikâye olurdu.</p>
@@ -348,7 +396,7 @@ Daha iyi bir insan olmak.</p>
 
 <div id="bottom"><div></div></div>
 
-
+<script src="okuma.js" defer></script>
 </body>
 
 </html>
