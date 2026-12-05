@@ -1,3 +1,6 @@
+> [!TIP]
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/kaygi-kurdu/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(12 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+
 # Kaygı Kurdu ile Ruh Sağlığı İpuçları
 
 Kaygıyı bir "bekçi köpeği" benzetmesiyle anlatan, kişisel hikâye, kuram ve dokuz alışkanlık önerisi içeren deneme. Nicky Case'in [Mental Health Tips feat. Anxiety Wolf](https://ncase.me/mental-health/) (2019) yazısının Türkçe uyarlaması.
