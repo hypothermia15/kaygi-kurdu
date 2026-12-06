@@ -16,4 +16,4 @@ Yazı bir hekimin değil, kendi deneyimini anlatan bir yazarın kaleminden çık
 
 ## Lisans
 
-Özgün deneme [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır ([LICENSE.txt](LICENSE.txt)). Bu çeviri ve uyarlama da CC0 ile paylaşılır.
+Özgün İngilizce deneme [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır; Türkçe çeviri ve 2026 uyarlama eklemeleri © Doç. Dr. Miraç Barış Usta telif korumasındadır ([LICENSE.txt](LICENSE.txt)).
