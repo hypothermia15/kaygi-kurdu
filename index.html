@@ -32,6 +32,7 @@
 
   <meta name="robots" content="index, follow, noai, noimageai">
   <meta name="tdm-reservation" content="1">
+  <link rel="manifest" href="manifest.webmanifest">
 </head>
 
 <body>
@@ -401,6 +402,7 @@ Daha iyi bir insan olmak.</p>
 
 <script src="okuma.js" defer></script>
   <script src="telif-koruma.js" data-telif-mod="tam" data-telif-sahip="Doç. Dr. Miraç Barış Usta" defer></script>
+  <script>window.addEventListener('load',function(){if('serviceWorker' in navigator&&location.protocol.startsWith('http')){navigator.serviceWorker.register('./sw.js').catch(function(){});}});</script>
 </body>
 
 </html>
