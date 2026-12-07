@@ -42,3 +42,7 @@ Kaynak: [ncase/mental-health](https://github.com/ncase/mental-health), commit `8
 - Günlük tutma, eudaimonia, uyku kitabı ve mavi ışık iddialarının kaynakları denetlenmedi.
 - Metindeki dış bağlantıların açılıp açılmadığı denetlenmedi.
 - Hedef okur kararı verilmedi. Metin ergen ve yetişkin okura uygun olacak biçimde yumuşatıldı.
+
+## 7 Aralık 2026 Güncellemesi
+
+- `<article role="main">` erişilebilirlik bölgesi, genişletilmiş `README.md` ve `CITATION.cff` eklendi.

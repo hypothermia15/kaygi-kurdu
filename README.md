@@ -1,21 +1,19 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/kaygi-kurdu/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(7 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/kaygi-kurdu/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Kaygı Kurdu ile Ruh Sağlığı İpuçları
 
-Kaygıyı bir "bekçi köpeği" benzetmesiyle anlatan, kişisel hikâye, kuram ve dokuz alışkanlık önerisi içeren deneme. Nicky Case'in [Mental Health Tips feat. Anxiety Wolf](https://ncase.me/mental-health/) (2019) yazısının Türkçe uyarlaması.
+Kaygıyı "ihtiyaçları korumaya çalışan aşırı tetikte bir bekçi kurdu" benzetmesiyle anlatan; duygu düzenleme kuramı, kanıta dayalı **9 günlük alışkanlık** ve yazdırılabilir **7 günlük rutin planlayıcı** sunan Türkçe psikoeğitim rehberi. Nicky Case'in [*Mental Health Tips feat. Anxiety Wolf*](https://ncase.me/mental-health/) (2019, CC0 1.0) çalışmasının Türkçe uyarlamasıdır; [*Kaygıyla Serüvenler!*](https://hypothermia15.github.io/kaygi-seruveni/) oyununun eşlikçisidir.
 
-**Canlı sayfa:** https://hypothermia15.github.io/kaygi-kurdu/
+- **Canlı sayfa:** https://hypothermia15.github.io/kaygi-kurdu/
+- **Özgün yazar ve depo:** Nicky Case — [ncase/mental-health](https://github.com/ncase/mental-health) (CC0 1.0)
+- **Türkçe uyarlama:** Doç. Dr. Miraç Barış Usta · Değişiklik kaydı: [UYARLAMA.md](UYARLAMA.md) · Atıf: [CITATION.cff](CITATION.cff)
 
-[![Kaygı Kurdu Önizleme](og-image.jpg)](https://hypothermia15.github.io/kaygi-kurdu/)
+## Özellikler ve Türkiye Başvuru Çerçevesi
 
-- Yazan: [Nicky Case](https://ncase.me/)
-- Çeviri ve uyarlama: Doç. Dr. Miraç Barış Usta (Kasım 2026)
-
-Özgün çalışma [ncase/mental-health](https://github.com/ncase/mental-health) deposundadır. Bu kopyada yalnızca Türkçe sayfa bulunur. Çevirinin kaynağı `index.md`, yayımlanan sayfa `index.html` dosyasıdır. Yapılan değişikliklerin tamamı [UYARLAMA.md](UYARLAMA.md) dosyasında yazılıdır.
-
-Yazı bir hekimin değil, kendi deneyimini anlatan bir yazarın kaleminden çıkmıştır. Bilgilendirme amaçlıdır ve muayenenin yerini tutmaz.
+- **3 okuma teması, yazı ölçeği ve çevrimdışı PWA:** Açık, Sepya ve Koyu okuma modları, 7 günlük alışkanlık takip çizelgesi ve `sw.js` çevrimdışı çalışma desteği içerir; hiçbir veri sunucuya gönderilmez.
+- **Klinik sınır ve acil başvuru:** Kişisel deneyim ve psikoeğitim metnidir; hekim muayenesi veya psikoterapi yerine geçmez. Acil can güvenliği riskinde **112**, çocuk ihmal/istismar veya şiddet şüphesinde **ALO 183**, süregelen yakınmalarda çocuk-ergen veya erişkin psikiyatrisi polikliniğine başvurulmalıdır.
 
 ## Lisans
 
-Özgün İngilizce deneme [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır; Türkçe çeviri ve 2026 uyarlama eklemeleri © Doç. Dr. Miraç Barış Usta telif korumasındadır ([LICENSE.txt](LICENSE.txt)).
+Özgün eser CC0 1.0 kamu malıdır; Türkçe çeviri ve uyarlama ekleri için bkz. [LICENSE.txt](LICENSE.txt) ve [UYARLAMA.md](UYARLAMA.md).
