@@ -7,6 +7,8 @@ Kaygıyı bir "bekçi köpeği" benzetmesiyle anlatan, kişisel hikâye, kuram v
 
 **Canlı sayfa:** https://hypothermia15.github.io/kaygi-kurdu/
 
+[![Kaygı Kurdu Önizleme](og-image.jpg)](https://hypothermia15.github.io/kaygi-kurdu/)
+
 - Yazan: [Nicky Case](https://ncase.me/)
 - Çeviri ve uyarlama: Doç. Dr. Miraç Barış Usta (Kasım 2026)
 
