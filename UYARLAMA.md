@@ -46,3 +46,4 @@ Kaynak: [ncase/mental-health](https://github.com/ncase/mental-health), commit `8
 ## 7 Aralık 2026 Güncellemesi
 
 - `<article role="main">` erişilebilirlik bölgesi, genişletilmiş `README.md` ve `CITATION.cff` eklendi.
+- Özgün metnin dışına sayfa başlığı ve *"Bu ne · Kimin için · Nasıl kullanılır ve sınırlar"* giriş pusulası ile denemenin sonuna bağımsız *"Uyarlayanın Bilimsel Kanıt Seçkisi"* kutusu (4 doğrulanmış DOI: `10.1037/1089-2680.2.3.271`, `10.1056/NEJMoa0804633`, `10.1016/j.brat.2014.04.006`, `10.1002/14651858.CD013162.pub2`) eklendi.

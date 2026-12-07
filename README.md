@@ -14,6 +14,13 @@ Kaygıyı "ihtiyaçları korumaya çalışan aşırı tetikte bir bekçi kurdu" 
 - **3 okuma teması, yazı ölçeği ve çevrimdışı PWA:** Açık, Sepya ve Koyu okuma modları, 7 günlük alışkanlık takip çizelgesi ve `sw.js` çevrimdışı çalışma desteği içerir; hiçbir veri sunucuya gönderilmez.
 - **Klinik sınır ve acil başvuru:** Kişisel deneyim ve psikoeğitim metnidir; hekim muayenesi veya psikoterapi yerine geçmez. Acil can güvenliği riskinde **112**, çocuk ihmal/istismar veya şiddet şüphesinde **ALO 183**, süregelen yakınmalarda çocuk-ergen veya erişkin psikiyatrisi polikliniğine başvurulmalıdır.
 
+## Seçilmiş Bilimsel Kaynaklar (Doğrulanmış DOI)
+
+- Gross JJ. The emerging field of emotion regulation: An integrative review. *Rev Gen Psychol*. 1998;2(3):271-299. [doi:10.1037/1089-2680.2.3.271](https://doi.org/10.1037/1089-2680.2.3.271)
+- Walkup JT, Albano AM, Piacentini J, ve ark. Cognitive behavioral therapy, sertraline, or a combination in childhood anxiety (CAMS). *N Engl J Med*. 2008;359(26):2753-2766. [doi:10.1056/NEJMoa0804633](https://doi.org/10.1056/NEJMoa0804633)
+- Craske MG, Treanor M, Conway CC, Zbozinek T, Vervliet B. Maximizing exposure therapy: an inhibitory learning approach. *Behav Res Ther*. 2014;58:10-23. [doi:10.1016/j.brat.2014.04.006](https://doi.org/10.1016/j.brat.2014.04.006)
+- James AC, Reardon T, Soler A, James G, Creswell C. Cognitive behavioural therapy for anxiety disorders in children and adolescents. *Cochrane Database Syst Rev*. 2020;11(11):CD013162. [doi:10.1002/14651858.CD013162.pub2](https://doi.org/10.1002/14651858.CD013162.pub2)
+
 ## Lisans
 
 Özgün eser CC0 1.0 kamu malıdır; Türkçe çeviri ve uyarlama ekleri için bkz. [LICENSE.txt](LICENSE.txt) ve [UYARLAMA.md](UYARLAMA.md).
