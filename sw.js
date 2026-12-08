@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'kaygi-kurdu-v4';
+const CACHE = 'kaygi-kurdu-v5';
 const CORE = [
   "./",
   "./index.html",

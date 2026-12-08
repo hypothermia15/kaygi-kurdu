@@ -186,10 +186,17 @@ html {
   margin-bottom: 6px;
 }
 @media (max-width: 720px) {
-  .kk-giris-kap { margin: 12px 14px 4px; padding: 14px; }
-  .kk-giris-izgara { grid-template-columns: 1fr; gap: 12px; }
-  .ilk-pusula { grid-template-columns: 1fr; gap: 6px; }
-  .bar-link, .bar-atla, .tema-btn, .yazi-btn { min-height: 40px; display: inline-flex; align-items: center; }
+  #top > div { height: 144px; }
+  .kk-giris-kap { margin: 9px 12px 4px; padding: 10px 12px; border-radius: 12px; }
+  .kk-giris-izgara { grid-template-columns: 1fr; gap: 8px; }
+  .kk-etiket { font-size: 10.5px; margin-bottom: 2px; }
+  .kk-ana-baslik { font-size: 19.5px; margin-bottom: 6px; }
+  .ilk-pusula { grid-template-columns: 1fr; gap: 4px; }
+  .pusula-kart { padding: 5px 9px; font-size: 12px; line-height: 1.36; border-radius: 8px; }
+  .pusula-kart b { display: inline; margin: 0 5px 0 0; }
+  .kk-kapak-levha img { aspect-ratio: 21 / 9; max-height: 112px; }
+  .kk-kapak-levha figcaption { padding: 4px 8px; font-size: 10.5px; }
+  .bar-link, .bar-atla, .tema-btn, .yazi-btn { min-height: 38px; display: inline-flex; align-items: center; }
 }
 
 .okuma-bar {

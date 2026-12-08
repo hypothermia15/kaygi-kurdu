@@ -3,6 +3,8 @@
 
 # Kaygı Kurdu ile Ruh Sağlığı İpuçları
 
+[![Kaygı Kurdu ile Ruh Sağlığı İpuçları](og-image.png)](https://hypothermia15.github.io/kaygi-kurdu/)
+
 Kaygıyı "ihtiyaçları korumaya çalışan aşırı tetikte bir bekçi kurdu" benzetmesiyle anlatan; duygu düzenleme kuramı, kanıta dayalı **9 günlük alışkanlık** ve yazdırılabilir **7 günlük rutin planlayıcı** sunan Türkçe psikoeğitim rehberi. Nicky Case'in [*Mental Health Tips feat. Anxiety Wolf*](https://ncase.me/mental-health/) (2019, CC0 1.0) çalışmasının Türkçe uyarlamasıdır; [*Kaygıyla Serüvenler!*](https://hypothermia15.github.io/kaygi-seruveni/) oyununun eşlikçisidir.
 
 - **Canlı sayfa:** https://hypothermia15.github.io/kaygi-kurdu/
