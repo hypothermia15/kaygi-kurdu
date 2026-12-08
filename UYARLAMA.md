@@ -47,3 +47,7 @@ Kaynak: [ncase/mental-health](https://github.com/ncase/mental-health), commit `8
 
 - `<article role="main">` erişilebilirlik bölgesi, genişletilmiş `README.md` ve `CITATION.cff` eklendi.
 - Özgün metnin dışına sayfa başlığı ve *"Bu ne · Kimin için · Nasıl kullanılır ve sınırlar"* giriş pusulası ile denemenin sonuna bağımsız *"Uyarlayanın Bilimsel Kanıt Seçkisi"* kutusu (4 doğrulanmış DOI: `10.1037/1089-2680.2.3.271`, `10.1056/NEJMoa0804633`, `10.1016/j.brat.2014.04.006`, `10.1002/14651858.CD013162.pub2`) eklendi.
+
+## 8 Aralık 2026 Görsel Güncellemesi
+
+- Özgün `<article>` metnine dokunulmadan uyarlayanın üst giriş kutusuna (`assets/img/kapak-levha.jpg`) ve sosyal paylaşım kartına (`og-image.png`) koruyucu kaygı kurdu, fener ve 9 günlük alışkanlık defterini betimleyen editoryal kapak levhası eklendi.

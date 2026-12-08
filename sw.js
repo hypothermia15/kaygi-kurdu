@@ -1,10 +1,11 @@
 'use strict';
-const CACHE = 'kaygi-kurdu-v3';
+const CACHE = 'kaygi-kurdu-v4';
 const CORE = [
   "./",
   "./index.html",
   "./index.css",
   "./okuma.js",
+  "./assets/img/kapak-levha.jpg",
   "./favicon.png",
   "./manifest.webmanifest"
 ];
