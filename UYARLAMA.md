@@ -51,3 +51,8 @@ Kaynak: [ncase/mental-health](https://github.com/ncase/mental-health), commit `8
 ## 8 Aralık 2026 Görsel Güncellemesi
 
 - Özgün `<article>` metnine dokunulmadan uyarlayanın üst giriş kutusuna (`assets/img/kapak-levha.jpg`) ve sosyal paylaşım kartına (`og-image.png`) koruyucu kaygı kurdu, fener ve 9 günlük alışkanlık defterini betimleyen editoryal kapak levhası eklendi.
+
+### 11 Aralık 2026 — Ruhsal Gelişim Atlası Bilimsel Eki ve GitHub Pro Yönetişimi
+- Özgün etkileşimli deneyime dokunmadan izole `atlas-bilim.css`, `atlas-veri.js` ve `atlas-bilim.js` modülü eklendi.
+- Açık / Sepya / Koyu okuma temaları, `A− / Aa / A+` yazı ölçeği, `/` ve `Ctrl+K` anlık arama, 6 gelişimsel/nörobiyolojik derinlik kartı, 3 kurgusal ÇRS eğitim vakası ve **16 PubMed/Crossref doğrulamalı DOI** kütüphanesi bütünleştirildi.
+- `.github/CODEOWNERS`, `.github/copilot-instructions.md` ve otomatik bütünlük doğrulama CI akışı (`.github/workflows/dogrulama.yml`) eklendi.

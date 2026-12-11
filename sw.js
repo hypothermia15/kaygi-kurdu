@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'kaygi-kurdu-v5';
+const CACHE = 'kaygi-kurdu-v6';
 const CORE = [
   "./",
   "./index.html",
@@ -7,7 +7,10 @@ const CORE = [
   "./okuma.js",
   "./assets/img/kapak-levha.jpg",
   "./favicon.png",
-  "./manifest.webmanifest"
+  "./manifest.webmanifest",
+  "./atlas-bilim.css?v=1",
+  "./atlas-veri.js?v=1",
+  "./atlas-bilim.js?v=1"
 ];
 
 self.addEventListener('install', event => {

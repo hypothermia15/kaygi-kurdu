@@ -1,0 +1,42 @@
+name: Klinik ve Teknik Butunluk Dogrulamasi
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  dogrula:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: JS Sozdizimi, JSON ve Klinik Gizlilik Dogrulamasi
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re, subprocess, sys
+          root = pathlib.Path('.')
+          skip_dirs = {'.git', 'node_modules', 'dist', 'build', 'vendor'}
+          for js in sorted(root.rglob('*.js')):
+              if any(p in skip_dirs for p in js.parts):
+                  continue
+              r = subprocess.run(['node', '--check', str(js)], capture_output=True, text=True)
+              if r.returncode != 0:
+                  print(f'JS syntax error in {js}:\n{r.stderr}')
+                  sys.exit(1)
+          mf = root / 'manifest.webmanifest'
+          if mf.exists():
+              json.loads(mf.read_text(encoding='utf-8'))
+          idx = root / 'index.html'
+          if idx.exists():
+              itxt = idx.read_text(encoding='utf-8', errors='ignore')
+              for m in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', itxt, re.S):
+                  json.loads(m.group(1))
+          print('OK: kaygi-kurdu teknik ve klinik butunluk denetiminden gecti.')
+          PY

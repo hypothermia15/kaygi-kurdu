@@ -2,7 +2,8 @@
   'use strict';
 
   var PREF_KEY = 'kaygi-kurdu-tercih-v1';
-  var PLAN_KEY = 'kaygi-kurdu-aliskanlik-v1';
+  /* KVKK / veri kaydetmeme ilkesi: alışkanlık planı yalnızca oturum belleğinde tutulur; eski yerel kayıt varsa temizlenir. */
+  try { window.localStorage.removeItem('kaygi-kurdu-aliskanlik-v1'); } catch (e) {}
   var THEMES = ['acik', 'sepya', 'koyu'];
   var SCALES = [100, 110, 120];
   var THEME_COLORS = { acik: '#202020', sepya: '#3a3126', koyu: '#14171c' };
@@ -44,12 +45,12 @@
   if (THEMES.indexOf(pref.tema) === -1) pref.tema = 'acik';
   if (SCALES.indexOf(pref.olcek) === -1) pref.olcek = 100;
 
-  var plan = loadJson(PLAN_KEY, {
+  var plan = {
     secili: {},
     aktifAliskanlik: 'meditasyon',
     notMetin: HABITS[0].ornek,
     gunler: [0, 0, 0, 0, 0, 0, 0]
-  });
+  };
   if (!plan.secili || typeof plan.secili !== 'object') plan.secili = {};
   if (!Array.isArray(plan.gunler) || plan.gunler.length !== 7) plan.gunler = [0, 0, 0, 0, 0, 0, 0];
 
@@ -128,7 +129,6 @@
         if (!plan.ozelNot) {
           plan.notMetin = h.ornek;
         }
-        saveJson(PLAN_KEY, plan);
         renderPlanner();
       });
 
@@ -171,8 +171,7 @@
         dBtn.appendChild(markSpan);
         dBtn.addEventListener('click', function () {
           plan.gunler[dIdx] = (state + 1) % 3;
-          saveJson(PLAN_KEY, plan);
-          renderPlanner();
+            renderPlanner();
         });
         daysEl.appendChild(dBtn);
       });
@@ -208,7 +207,6 @@
       noteInput.addEventListener('input', function () {
         plan.notMetin = noteInput.value;
         plan.ozelNot = Boolean(noteInput.value.trim());
-        saveJson(PLAN_KEY, plan);
       });
     }
 
@@ -222,7 +220,6 @@
           ozelNot: false,
           gunler: [0, 0, 0, 0, 0, 0, 0]
         };
-        saveJson(PLAN_KEY, plan);
         renderPlanner();
       });
     }
