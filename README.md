@@ -25,4 +25,4 @@ Kaygıyı "ihtiyaçları korumaya çalışan aşırı tetikte bir bekçi kurdu" 
 
 ## Lisans
 
-Özgün eser CC0 1.0 kamu malıdır; Türkçe çeviri ve uyarlama ekleri için bkz. [LICENSE.txt](LICENSE.txt) ve [UYARLAMA.md](UYARLAMA.md).
+Özgün eser CC0 1.0 kamu malıdır (üst lisans: [LICENSE.txt](LICENSE.txt)); Türkçe çeviri ve uyarlama eklerinin telif bildirimi için bkz. [NOTICE.md](NOTICE.md), değişiklik dökümü için [UYARLAMA.md](UYARLAMA.md).
