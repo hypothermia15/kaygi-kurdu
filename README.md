@@ -1,5 +1,5 @@
 > [!TIP]
-> **Sitede:** [miracbarisusta.com/kaygi-kurdu](https://miracbarisusta.com/kaygi-kurdu/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/kaygi-kurdu/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Sitede:** [miracbarisusta.com/kaygi-kurdu](https://miracbarisusta.com/kaygi-kurdu/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/kaygi-kurdu/) · **Tüm 30 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Kaygı Kurdu ile Ruh Sağlığı İpuçları
 
