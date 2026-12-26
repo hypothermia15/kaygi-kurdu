@@ -1,0 +1,16 @@
+name: DOI Dogrulama
+
+# Haftalik kaynakca butunluk denetimi: depodaki tum DOI'ler doi.org uzerinde
+# kayitli mi? Ortak is akisi hypothermia15/hypothermia15 deposundadir.
+
+on:
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  doi:
+    uses: hypothermia15/hypothermia15/.github/workflows/doi-kontrol.yml@main
